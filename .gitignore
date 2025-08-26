@@ -1,0 +1,42 @@
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output
+/build/
+/bin/
+/dist/
+
+# Go workspace & packages
+/pkg/
+/vendor/
+
+# Go module cache
+*.mod
+*.sum
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage files
+*.cover
+coverage.out
+
+# Dependency tools (optional)
+gomodcache/
